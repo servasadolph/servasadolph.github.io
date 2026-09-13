@@ -88,3 +88,20 @@ redirect_from:
     <p>Job description: Developing medical AI systems for blood-cell image analysis, domain adaptation across clinical sites, multimodal report generation, and RAG-based clinical decision-support workflows, working with <a href="https://home.sch.ac.kr/profile/main.jsp?id=8bcb6229bdbd2ebb88f25058db0597e6c86482e6c745cf914a2d3e61be754acb2197c74bb2db433d">Prof. Woo Ji-Young</a>.</p>
   </article>
 </div>
+
+## Global entrepreneurship and awards
+
+<div class="timeline-list">
+  <article class="timeline-item">
+    <div class="timeline-item__header">
+      <h3>FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan</h3>
+      <span>2026.09</span>
+    </div>
+    <p>Tokyo University of Agriculture and Technology, Japan.</p>
+    <ul>
+      <li>Completed the program at Tokyo University of Agriculture and Technology, held from September 6-11, 2026.</li>
+      <li>Worked in an international, interdisciplinary setting focused on transforming economies and societies with bio-science and technology.</li>
+      <li>Received the Interdisciplinary Innovation Award.</li>
+    </ul>
+  </article>
+</div>

@@ -21,7 +21,7 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "files" / "Servas_Adolph_CV_2024_Updated_09.pdf"
+OUTPUT = ROOT / "files" / "Servas_Adolph_CV_2026_Updated_09.pdf"
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
 INK = colors.HexColor("#0d1b2a")
@@ -316,8 +316,11 @@ def build():
             "at Soonchunhyang University, South Korea. His work focuses on AI for healthcare, especially medical "
             "image analysis, domain adaptation, multimodal clinical report generation, and practical LLM/RAG systems. "
             "He develops AI models that remain reliable across hospitals, imaging devices, clinical environments, "
-            "and patient populations where data distributions differ. His long-term goal is to build practical, "
-            "trustworthy AI health systems for real-world settings, including Tanzania and other low-resource contexts.",
+            "and patient populations where data distributions differ. He also connects research with innovation and "
+            "entrepreneurship through international programs such as the FLOuRISH Academic Entrepreneurship Global "
+            "Program 2026 in Japan. His long-term goal is to build "
+            "practical, trustworthy AI health systems for real-world settings, including Tanzania and other "
+            "low-resource contexts.",
             st["body"],
         )
     )
@@ -516,6 +519,8 @@ def build():
                 "2014 Excellence Award - Certificate of IT Essentials: PC Hardware and Software, Cisco Networking Academy.",
                 "2019 Excellence Award - Certificate Software Developer Program and Adobe Photoshop Design.",
                 "2019 Excellence Award - Certificate of Korea Culture Exchange Program (PASS Program).",
+                "2026 Certificate of Completion - FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan, Tokyo University of Agriculture and Technology, September 6-11, 2026.",
+                "2026 Interdisciplinary Innovation Award - FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan.",
             ],
             st,
         )
@@ -537,7 +542,7 @@ def build():
         )
     )
     story.append(Spacer(1, 4))
-    story.append(p("Last updated: August 2026", st["meta"]))
+    story.append(p("Last updated: September 2026", st["meta"]))
 
     doc.build(story)
 

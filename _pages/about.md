@@ -52,6 +52,10 @@ I hold an MSc in Big Data Engineering (2023) from Soonchunhyang University and a
 <div class="news-list">
   <div class="news-item">
     <time>2026</time>
+    <p>Completed the <strong>FLOuRISH Academic Entrepreneurship Global Program 2026 in Japan</strong> at Tokyo University of Agriculture and Technology and received the <strong>Interdisciplinary Innovation Award</strong>.</p>
+  </div>
+  <div class="news-item">
+    <time>2026</time>
     <p>Our paper <strong>"Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet"</strong> was accepted by <strong>Applied Sciences</strong>.</p>
   </div>
   <div class="news-item">
