@@ -1,0 +1,49 @@
+- id: pancreas-segmentation
+  type: journal
+  title: "Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet"
+  authors:
+    - "Yunjung Hong"
+    - "Servas Adolph Tarimo"
+    - "Jiyoung Woo"
+  venue: "Applied Sciences, 16(12), 5764, 2026."
+  doi: "10.3390/app16125764"
+
+- id: diffusion-wasserstein-gan
+  type: journal
+  title: "Diffusion-based Wasserstein Generative Adversarial Network for Blood Cell Image Augmentation"
+  authors:
+    - "Emmanuel Edward Ngasa"
+    - "Mi-Ae Jang"
+    - "Servas Adolph Tarimo"
+    - "Jiyoung Woo"
+    - "Hee Bong Shin"
+  venue: "Engineering Applications of Artificial Intelligence, 2024."
+  doi: "10.1016/j.engappai.2024.108221"
+
+- id: wbc-yolo-vit
+  type: journal
+  title: "WBC YOLO-ViT: 2-Way 2-Stage White Blood Cell Detection and Classification with a Combination of YOLOv5 and Vision Transformer"
+  authors:
+    - "Servas Adolph Tarimo"
+    - "Mi-Ae Jang"
+    - "Emmanuel Edward Ngasa"
+    - "Hee Bong Shin"
+    - "HyoJin Shin"
+    - "Jiyoung Woo"
+  venue: "Computers in Biology and Medicine, 2024."
+  doi: "10.1016/j.compbiomed.2023.107875"
+
+- id: adapting-yolo-vit-mds
+  type: conference
+  title: "Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell"
+  authors: []
+  venue: "Proceedings of the Korea Society of Computer and Information Conference, 2024."
+
+- id: wbc-yolov5-hybrid
+  type: conference
+  title: "White Blood Cell Detection and Classification using YOLOv5 with Hybrid ResNet50-VGG16-SVM"
+  authors:
+    - "Servas Adolph Tarimo"
+    - "Jiyoung Woo"
+  venue: "Proceedings of the 6th International Conference on ICT for Smart Health & Home (ICT4sHealth & Home), Kota Kinabalu, Malaysia, December 18-22, 2022."
+  note: "Presentation: December 19, 2022."
