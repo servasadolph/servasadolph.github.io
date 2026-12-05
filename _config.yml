@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Servas Adolph"
 title_separator          : "-"
 name                     : &name "Servas Adolph"
-description              : &description "Servas Adolph's academic portfolio - Multimodal AI research for healthcare"
+description              : &description "Servas Adolph's academic portfolio - Robust medical AI and domain adaptation for healthcare"
 url                      : https://servasadolph.github.io
 baseurl                  : ""
 repository               : "servasadolph/servasadolph.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Servas Adolph"
   pronouns         :
-  bio              : "PhD researcher in multimodal AI for healthcare"
+  bio              : "PhD researcher in medical AI and domain adaptation"
   location         : "Asan, South Korea"
   employer         : "Soonchunhyang University"
   uri              :

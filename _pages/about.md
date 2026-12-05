@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Servas Adolph"
-excerpt: "PhD researcher in multimodal AI, domain adaptation, and clinical machine learning for healthcare."
+excerpt: "PhD researcher in medical AI and domain adaptation for healthcare."
 author_profile: true
 redirect_from:
   - /about/
@@ -12,15 +12,11 @@ redirect_from:
 
 [View CV](/cv-viewer/){: .profile-link}
 
-I am a PhD researcher in Future Convergence Technology / Big Data Engineering at [Soonchunhyang University](https://www.sch.ac.kr/), South Korea. My work focuses on AI for healthcare, with an emphasis on building intelligent systems that can support clinical decision-making and improve access to reliable medical insight.
+I am a PhD researcher in Future Convergence Technology / Big Data Engineering at [Soonchunhyang University](https://www.sch.ac.kr/), South Korea, developing robust AI systems for healthcare. My primary research focuses on domain adaptation for medical imaging: helping models remain reliable across hospitals, imaging devices, clinical environments, and patient populations.
 
-My core research area is domain adaptation. I develop AI models that remain reliable when transferred across hospitals, imaging devices, clinical environments, and patient populations where data distributions may differ. I also design multimodal systems that combine medical images, clinical notes, and other patient data to support a more complete understanding of health conditions.
+I also work on multimodal clinical report generation and grounded large-language-model systems using Retrieval-Augmented Generation (RAG). Beyond medical AI, I have applied this approach through Matokeo Yangu, a bilingual platform that helps Tanzanian students check exam results and receive AI-guided advice on university and career pathways.
 
-Beyond research, I build applied AI systems using large language models. I use Retrieval-Augmented Generation (RAG) to make AI responses more accurate, traceable, and grounded in trusted information rather than unsupported generation. I have also applied this thinking beyond medicine through Matokeo Yangu, a bilingual platform that helps Tanzanian students check exam results and receive AI-guided advice on university and career pathways.
-
-I am from Tanzania, and that background shapes the problems I care about. My goal is to build AI health systems that are not only accurate, but also practical, trustworthy, and useful in real-world settings, especially in places like Tanzania and other parts of Africa where access to specialists can be limited.
-
-I hold an MSc in Big Data Engineering (2023) from Soonchunhyang University and a BSc in Computer Engineering & Information Technology from the United African University of Tanzania. Full education and research experience details are on the [Education & Experience](/cv/) page.
+As someone from Tanzania, I am especially interested in practical, trustworthy healthcare tools for Tanzania and other low-resource settings. I hold an MSc in Big Data Engineering from Soonchunhyang University and a BSc in Computer Engineering & Information Technology from the United African University of Tanzania. Full education and research experience details are on the [Education & Experience](/cv/) page.
 
 ## Research Focus
 
@@ -43,7 +39,7 @@ I hold an MSc in Big Data Engineering (2023) from Soonchunhyang University and a
   <article class="focus-item">
     <h3>Blood Cell Classification & Domain Adaptation</h3>
     <p class="focus-item__meta">2021.09 - 2024 · Completed</p>
-    <p>I work on classifying white blood cells and other blood cells across hospitals with different equipment. This includes a Weight Module that prevents the model from learning misleading patterns when source and target hospitals do not fully match, and reinforcement learning-based style transfer to bridge visual differences between hospitals.</p>
+    <p>I develop methods that help blood-cell AI models handle differences between hospitals, imaging devices, and clinical datasets. The goal is to make medical image analysis more reliable when the data changes from one clinical setting to another.</p>
   </article>
 </div>
 
@@ -56,7 +52,7 @@ I hold an MSc in Big Data Engineering (2023) from Soonchunhyang University and a
   </div>
   <div class="news-item">
     <time>2026</time>
-    <p>Our paper <strong>"Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet"</strong> was accepted by <strong>Applied Sciences</strong>.</p>
+    <p>Our paper <strong>"Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet"</strong> was published in <strong>Applied Sciences</strong>.</p>
   </div>
   <div class="news-item">
     <time>2024</time>
