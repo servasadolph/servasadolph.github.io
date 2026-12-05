@@ -459,8 +459,9 @@ def build():
     story.append(
         simple_rows(
             [
-                ("2026 - Present", "Domain Adaptation in Medical AI - robust healthcare models across hospitals, imaging devices, and patient populations."),
+                ("2023 - Present", "Domain Adaptation in Medical AI - robust healthcare models across hospitals, imaging devices, and patient populations."),
                 ("2026 - Present", "Multimodal Report Generation for Blood Smear Analysis - microscopy-to-report generation for clinical workflows."),
+                ("2026.09, Completed", "Project LITE: Light-based Identification of Targeted Salmonella for Early Detection - FLOuRISH team project proposing a rinsable DNA-aptamer fluorescence spray for early Salmonella screening on tomato plants; received the Interdisciplinary Innovation Award. My contribution was designing the proposed image-analysis workflow for before/after comparison, hotspot detection, signal scoring, and PASS/HOLD/ISOLATE decision support."),
                 ("2026, Completed", "Matokeo Yangu - bilingual platform for Tanzanian students to check exam results and receive AI-guided university and career advice."),
                 ("2021.09 - 2024, Completed", "WBC Detection & Classification - automated white blood cell detection, counting, and classification with YOLO and Vision Transformers."),
                 ("2021 - 2024, Completed", "Generative models for blood-cell image augmentation and class-imbalance mitigation."),
