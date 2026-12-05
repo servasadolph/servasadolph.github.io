@@ -1,0 +1,10 @@
+# For a new config, save as:  Windows  C:\Users\<you>\.ssh\config
+#                             Mac/Linux ~/.ssh/config
+# If you already have a config, add this Host block to it instead of replacing it.
+# Replace the placeholders, then connect with: ssh myserver
+# (or pick "myserver" in VS Code Remote-SSH)
+
+Host myserver
+    HostName <SERVER_IP>
+    User <YOUR_ID>
+    Port 22
