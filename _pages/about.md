@@ -55,6 +55,10 @@ My long-term goal is to build practical, trustworthy AI tools for Tanzania and o
     <p>Our paper <strong>"Pancreas Segmentation Using a Two-Stage Pipeline of Faster R-CNN and TransUNet"</strong> was published in <strong>Applied Sciences</strong>.</p>
   </div>
   <div class="news-item">
+    <time>2026</time>
+    <p>Added the conference paper <strong>"Self-Augmented Audio-Visual Deepfake Detection with Zero-Shot Voice Cloning and Face Reenactment"</strong> to the publications list.</p>
+  </div>
+  <div class="news-item">
     <time>2024</time>
     <p>Our paper <strong>"WBC YOLO-ViT: 2-Way 2-Stage White Blood Cell Detection and Classification with a Combination of YOLOv5 and Vision Transformer"</strong> was accepted by <strong>Computers in Biology and Medicine</strong>.</p>
   </div>
@@ -64,7 +68,7 @@ My long-term goal is to build practical, trustworthy AI tools for Tanzania and o
   </div>
   <div class="news-item">
     <time>2024</time>
-    <p>Our paper <strong>"Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell"</strong> was presented at the <strong>Proceedings of the Korea Society of Computer and Information Conference</strong>.</p>
+    <p>Our paper <strong>"Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell"</strong> was presented at the <strong>Korean Society of Computer and Information Conference</strong>.</p>
   </div>
   <div class="news-item">
     <time>2023</time>
