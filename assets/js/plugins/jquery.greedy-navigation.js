@@ -11,6 +11,12 @@ var $vlinks = $('#site-nav .visible-links');
 var $vlinks_persist_tail = $vlinks.children("*.persist.tail");
 var $hlinks = $('#site-nav .hidden-links');
 
+function syncNavButton() {
+  var isOpen = !$hlinks.hasClass('hidden');
+  $btn.attr('aria-expanded', isOpen ? 'true' : 'false');
+  $btn.attr('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+}
+
 var breaks = [];
 
 function updateNav() {
@@ -55,6 +61,8 @@ function updateNav() {
     }
   }
 
+  syncNavButton();
+
   // Keep counter updated
   $btn.attr("count", breaks.length);
 
@@ -76,6 +84,7 @@ screen.orientation.addEventListener("change", function () {
 $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
   $(this).toggleClass('close');
+  syncNavButton();
 });
 
 updateNav();

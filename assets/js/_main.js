@@ -173,14 +173,19 @@ $(document).ready(function () {
 
   // Follow menu drop down
   $(".author__urls-wrapper button").on("click", function () {
-    $(".author__urls").fadeToggle("fast", function () { });
-    $(".author__urls-wrapper button").toggleClass("open");
+    var $button = $(this);
+    var willOpen = !$button.hasClass("open");
+    $button.siblings(".author__urls").fadeToggle("fast", function () { });
+    $button.toggleClass("open", willOpen);
+    $button.attr("aria-expanded", willOpen ? "true" : "false");
+    $button.attr("aria-label", willOpen ? "Hide profile links" : "Show profile links");
   });
 
   // Restore the follow menu if toggled on a window resize
   jQuery(window).on('resize', function () {
     if ($('.author__urls.social-icons').css('display') == 'none' && $(window).width() >= scssLarge) {
       $(".author__urls").css('display', 'block')
+      $(".author__urls-wrapper button").removeClass("open").attr("aria-expanded", "false").attr("aria-label", "Show profile links");
     }
   });
 
