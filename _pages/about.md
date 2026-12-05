@@ -10,7 +10,7 @@ redirect_from:
 
 ## About me
 
-[View CV](/cv-viewer/){: .profile-link}
+[View CV](/cv-viewer/){: .profile-link} [GitHub](https://github.com/servasadolph){: .profile-link}
 
 I am a PhD researcher in Future Convergence Technology / Big Data Engineering at [Soonchunhyang University](https://www.sch.ac.kr/), South Korea, developing robust AI systems for healthcare. My primary research focuses on domain adaptation for medical imaging: helping models remain reliable across hospitals, imaging devices, clinical environments, and patient populations.
 

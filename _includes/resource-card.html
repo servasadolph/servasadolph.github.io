@@ -1,0 +1,30 @@
+<article class="resource-item">
+  <h3>{{ include.resource.title }}</h3>
+  <p class="resource-item__meta">{{ include.resource.status }} &middot; {{ include.resource.level | capitalize }}</p>
+  <p class="resource-item__badges">
+    {% for w in include.resource.where %}<span class="resource-badge">{{ w | capitalize }}</span>{% endfor %}
+  </p>
+  <p>{{ include.resource.description }}</p>
+  {% if include.resource.tags and include.resource.tags.size > 0 %}
+  <p class="resource-item__tags">{{ include.resource.tags | join: ", " }}</p>
+  {% endif %}
+  {% assign has_actions = false %}
+  {% if include.resource.guide_url and include.resource.guide_url != "" %}{% assign has_actions = true %}{% endif %}
+  {% if include.resource.repo_url and include.resource.repo_url != "" %}{% assign has_actions = true %}{% endif %}
+  {% if include.resource.files and include.resource.files.size > 0 %}{% assign has_actions = true %}{% endif %}
+  {% if has_actions %}
+  <p class="resource-item__actions">
+    {% if include.resource.guide_url and include.resource.guide_url != "" %}
+    <a class="resource-action" href="{{ include.resource.guide_url }}">Read the guide</a>
+    {% endif %}
+    {% if include.resource.repo_url and include.resource.repo_url != "" %}
+    <a class="resource-action" href="{{ include.resource.repo_url }}">View on GitHub</a>
+    {% endif %}
+    {% if include.resource.files and include.resource.files.size > 0 %}
+    {% for file in include.resource.files %}
+    <a class="resource-action" href="{{ file.path }}" download>Download {{ file.name }}</a>
+    {% endfor %}
+    {% endif %}
+  </p>
+  {% endif %}
+</article>

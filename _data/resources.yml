@@ -1,0 +1,43 @@
+- slug: local-machine-setup
+  title: "Local Computer Setup Guide"
+  category: guide
+  where: [local]
+  level: beginner
+  status: "Coming soon"
+  description: "Prepare your own computer: install VS Code, Git and Python, create SSH keys, and connect to a remote server with VS Code, PuTTY or MobaXterm. Will walk through each step in order."
+  tags: [Windows, VS Code, Git, SSH, PuTTY, MobaXterm]
+  guide_url: ""
+  repo_url: ""
+  files: []
+  updated: 2026-12-05
+  visible: true
+
+- slug: lab-gpu-server-guide
+  title: "Lab GPU Server Guide"
+  category: guide
+  where: [server, admin]
+  level: beginner
+  status: "Coming soon"
+  description: "Will cover working on a shared Linux GPU server: setting up a virtual environment with venv, uv, or conda; checking GPU availability; using the lab's data disk; running long jobs in tmux; and basic account, sudo, and disk-mounting administration."
+  tags: [Linux, Ubuntu, GPU, CUDA, uv, conda, tmux]
+  guide_url: ""
+  repo_url: ""
+  files: []
+  updated: 2026-12-05
+  visible: true
+
+- slug: ssh-config-example
+  title: "SSH Config Example"
+  category: config
+  where: [local]
+  level: beginner
+  status: "2026"
+  description: "A ready-to-edit SSH config template for saving a server connection, so you can reconnect from a terminal or VS Code Remote-SSH with one name instead of retyping the host each time."
+  tags: [SSH, VS Code]
+  guide_url: ""
+  repo_url: ""
+  files:
+    - name: ssh_config.example
+      path: /assets/resources/ssh-config-example/ssh_config.example
+  updated: 2026-12-05
+  visible: true
