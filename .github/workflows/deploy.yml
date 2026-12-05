@@ -32,6 +32,14 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate site output
+        run: python tools/validate_site.py
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5.0.0
         with:
