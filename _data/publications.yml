@@ -36,8 +36,10 @@
 - id: adapting-yolo-vit-mds
   type: conference
   title: "Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell"
-  authors: []
-  venue: "Proceedings of the Korea Society of Computer and Information Conference, 2024."
+  authors:
+    - "S.A. Tarimo"
+    - "J. Woo"
+  venue: "한국컴퓨터정보학회 학술발표논문집 32 (2), 371-372"
 
 - id: wbc-yolov5-hybrid
   type: conference
@@ -47,3 +49,12 @@
     - "Jiyoung Woo"
   venue: "Proceedings of the 6th International Conference on ICT for Smart Health & Home (ICT4sHealth & Home), Kota Kinabalu, Malaysia, December 18-22, 2022."
   note: "Presentation: December 19, 2022."
+
+- id: self-augmented-audio-visual-deepfake-detection
+  type: conference
+  title: "Self-Augmented Audio-Visual Deepfake Detection with Zero-Shot Voice Cloning and Face Reenactment"
+  authors:
+    - "S.A. Tarimo"
+    - "E.E. Ngasa"
+    - "G.L. Martin"
+  year: "2026"

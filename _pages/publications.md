@@ -17,7 +17,7 @@ author_profile: true
       {% assign penultimate = publication.authors.size | minus: 1 %}
       <p class="publication-item__authors">{% for author in publication.authors %}{{ author }}{% if publication.authors.size == 2 and forloop.index == 1 %} and {% elsif forloop.last %}.{% elsif forloop.index == penultimate %}, and {% else %}, {% endif %}{% endfor %}</p>
     {% endif %}
-    <p class="publication-item__venue">{{ publication.venue }}</p>
+    {% if publication.venue %}<p class="publication-item__venue">{{ publication.venue }}</p>{% elsif publication.year %}<p class="publication-item__venue">{{ publication.year }}</p>{% endif %}
     {% if publication.doi %}<p class="publication-item__links"><a href="https://doi.org/{{ publication.doi }}">DOI</a></p>{% endif %}
   </article>
   {% endfor %}
@@ -34,8 +34,9 @@ author_profile: true
       {% assign penultimate = publication.authors.size | minus: 1 %}
       <p class="publication-item__authors">{% for author in publication.authors %}{{ author }}{% if publication.authors.size == 2 and forloop.index == 1 %} and {% elsif forloop.last %}.{% elsif forloop.index == penultimate %}, and {% else %}, {% endif %}{% endfor %}</p>
     {% endif %}
-    <p class="publication-item__venue">{{ publication.venue }}</p>
+    {% if publication.venue %}<p class="publication-item__venue">{{ publication.venue }}</p>{% elsif publication.year %}<p class="publication-item__venue">{{ publication.year }}</p>{% endif %}
     {% if publication.note %}<p class="publication-item__note">{{ publication.note }}</p>{% endif %}
   </article>
   {% endfor %}
 </div>
+

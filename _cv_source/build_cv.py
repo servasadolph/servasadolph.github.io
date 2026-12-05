@@ -491,11 +491,13 @@ def build():
         "Conference papers and presentations are listed separately from journal articles for clearer academic review.",
     )
     conference_papers = [
-        "S.A. Tarimo, \"Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell,\" <i>Proceedings of the Korea Society of Computer and Information Conference</i>, 2024.",
+        "S.A. Tarimo and J. Woo, \"Adapting YOLO-ViT for Differential Diagnosis of Myelodysplastic Syndromes and Normal Blood Cell,\" <i>Proceedings of the Korean Society of Computer and Information Conference</i>, vol. 32, no. 2, pp. 371-372, 2024.",
         "S.A. Tarimo and J. Woo, \"White Blood Cell Detection and Classification using YOLOv5 with Hybrid ResNet50-VGG16-SVM,\" in <i>Proceedings of the 6th International Conference on ICT for Smart Health & Home (ICT4sHealth & Home)</i>, Kota Kinabalu, Malaysia, December 18-22, 2022. Presentation: December 19, 2022.",
+        'S.A. Tarimo, E.E. Ngasa, and G.L. Martin, "Self-Augmented Audio-Visual Deepfake Detection with Zero-Shot Voice Cloning and Face Reenactment," 2026.',
     ]
     for i, paper in enumerate(conference_papers, 1):
         story.append(p(f"{i}. {paper}", st["paper"]))
+
 
     new_section(
         story,
