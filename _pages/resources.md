@@ -79,12 +79,20 @@ Guides, configuration files, scripts and templates I made and share openly. Free
 </div>
 {% endif %}
 
+{% assign supported_categories = "guide,config,script,template,slides,other" | split: "," %}
 {% assign cat_other = resources_visible | where: "category", "other" %}
-{% if cat_other.size > 0 %}
+{% assign has_unknown_category = false %}
+{% for resource in resources_visible %}
+  {% unless supported_categories contains resource.category %}{% assign has_unknown_category = true %}{% endunless %}
+{% endfor %}
+{% if cat_other.size > 0 or has_unknown_category %}
 ## Other
 
 <div class="resource-list">
   {% for resource in cat_other %}{% include resource-card.html resource=resource %}{% endfor %}
+  {% for resource in resources_visible %}
+    {% unless supported_categories contains resource.category %}{% include resource-card.html resource=resource %}{% endunless %}
+  {% endfor %}
 </div>
 {% endif %}
 
