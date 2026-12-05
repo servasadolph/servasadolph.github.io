@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Servas Adolph"
-excerpt: "PhD researcher in medical AI and domain adaptation for healthcare."
+excerpt: "PhD researcher in domain adaptation for medical AI and healthcare."
 author_profile: true
 redirect_from:
   - /about/
@@ -14,16 +14,16 @@ redirect_from:
 
 I am a PhD researcher in Future Convergence Technology / Big Data Engineering at [Soonchunhyang University](https://www.sch.ac.kr/), South Korea, developing robust AI systems for healthcare. My primary research focuses on domain adaptation for medical imaging: helping models remain reliable across hospitals, imaging devices, clinical environments, and patient populations.
 
-I also work on multimodal clinical report generation and grounded large-language-model systems using Retrieval-Augmented Generation (RAG). Beyond medical AI, I have applied this approach through Matokeo Yangu, a bilingual platform that helps Tanzanian students check exam results and receive AI-guided advice on university and career pathways.
+I also work on multimodal clinical report generation and grounded large-language-model systems using Retrieval-Augmented Generation (RAG).
 
-As someone from Tanzania, I am especially interested in practical, trustworthy healthcare tools for Tanzania and other low-resource settings. I hold an MSc in Big Data Engineering from Soonchunhyang University and a BSc in Computer Engineering & Information Technology from the United African University of Tanzania. Full education and research experience details are on the [Education & Experience](/cv/) page.
+My long-term goal is to build practical, trustworthy AI tools for Tanzania and other low-resource settings. I hold an MSc in Big Data Engineering from Soonchunhyang University and a BSc in Computer Engineering & Information Technology from the United African University of Tanzania. Full education and research experience details are on the [Education & Experience](/cv/) page.
 
 ## Research Focus
 
 <div class="focus-list">
   <article class="focus-item">
     <h3>Domain Adaptation in Medical AI</h3>
-    <p class="focus-item__meta">2026 - Present</p>
+    <p class="focus-item__meta">2023 - Present</p>
     <p>I build models that keep working well when moved from one hospital to another, even when the images, machines, or patient data look different. This helps AI tools stay accurate in real hospitals, not just in one lab's dataset.</p>
   </article>
   <article class="focus-item">

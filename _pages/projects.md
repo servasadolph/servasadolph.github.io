@@ -11,7 +11,7 @@ Each project is designed with real-world deployment in mind — not just benchma
 <div class="project-list">
   <article class="project-item">
     <h3>Domain Adaptation in Medical AI</h3>
-    <p class="project-item__meta">2026 - Present</p>
+    <p class="project-item__meta">2023 - Present</p>
     <p>A medical AI research project focused on building models that generalize across hospitals, imaging devices, and patient populations when clinical data distributions differ between source and target sites.</p>
     <p class="project-item__tags">Domain Adaptation, Transfer Learning, Medical Imaging, Clinical AI, Cross-site Generalization</p>
   </article>
