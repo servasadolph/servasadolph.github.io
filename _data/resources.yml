@@ -4,8 +4,8 @@
   where: [local]
   level: beginner
   status: "2026"
-  description: "Prepare your own computer: install VS Code, Git and Python, create SSH keys, and connect to a remote server with VS Code, PuTTY or MobaXterm."
-  tags: [Windows, VS Code, Git, SSH, PuTTY, MobaXterm]
+  description: "Prepare your own computer for Python work: check and install Python, VS Code, and Git, create a virtual environment, and install beginner libraries."
+  tags: [Windows, macOS, Ubuntu, Python, VS Code, Git, venv]
   guide_url: "https://github.com/servasadolph/resources/blob/main/guides/local-machine-setup/README.md"
   repo_url: ""
   files: []
